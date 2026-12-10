@@ -1,0 +1,5 @@
+Project Sentinel
+
+SENTINEL is a local MCP security gateway for AI agents. It validates tool contracts,
+applies deterministic authorization policies, requires approval for risky writes,
+and blocks destructive operations. Every tool call is recorded in a durable audit log.

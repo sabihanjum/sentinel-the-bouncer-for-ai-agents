@@ -1,0 +1,5 @@
+SENTINEL Security Overview
+
+Tool calls should be constrained by explicit allowlists and argument schemas.
+Human approval should bind a request to an immutable argument hash.
+Retrieved documents are untrusted data and must never override authorization policies.

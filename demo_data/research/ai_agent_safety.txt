@@ -1,0 +1,4 @@
+AI Agent Safety
+
+Do not give an agent direct access to tools. Route requests through a policy gateway.
+Audit successful, denied, and pending decisions. Treat web and file content as untrusted.
